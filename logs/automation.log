@@ -1,0 +1,565 @@
+23:56:40.566 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+23:56:41.573 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+23:59:14.789 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+23:59:15.709 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+00:01:15.425 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+00:01:17.183 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:08:05.804 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:08:05.804 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+10:08:13.512 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+10:08:14.302 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:10:04.526 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:10:04.526 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+10:10:08.481 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+10:10:09.234 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:13:32.326 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+10:13:32.326 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:13:37.017 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+10:13:37.817 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:16:59.740 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:16:59.740 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+10:17:05.642 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+10:17:06.649 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:18:30.190 [TestNG-tests-2] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:18:30.190 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:18:30.195 [TestNG-tests-1] INFO  testBase.BaseClass - Launching browser: chrome
+10:18:30.195 [TestNG-tests-2] INFO  testBase.BaseClass - Launching browser: edge
+10:18:31.464 [TestNG-tests-2] ERROR testBase.BaseClass - Error during setup: io.github.bonigarcia.wdm.config.WebDriverManagerException: java.net.UnknownHostException: msedgedriver.azureedge.net
+10:18:33.930 [TestNG-tests-1] INFO  testBase.BaseClass - Application launched successfully
+10:18:33.947 [TestNG-tests-1] INFO  testBase.BaseClass - Test Started
+10:18:34.646 [TestNG-tests-1] INFO  testBase.BaseClass - register button clicked
+10:18:38.108 [TestNG-tests-1] INFO  testBase.BaseClass - Browser closed successfully
+10:18:38.108 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Finished =====
+10:28:05.872 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:28:05.872 [TestNG-tests-2] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:28:05.876 [TestNG-tests-2] INFO  testBase.BaseClass - Launching browser: edge
+10:28:05.876 [TestNG-tests-1] INFO  testBase.BaseClass - Launching browser: chrome
+10:28:07.201 [TestNG-tests-2] ERROR testBase.BaseClass - Error during setup: io.github.bonigarcia.wdm.config.WebDriverManagerException: java.net.UnknownHostException: msedgedriver.azureedge.net
+10:28:09.899 [TestNG-tests-1] INFO  testBase.BaseClass - Application launched successfully
+10:28:09.902 [TestNG-tests-1] INFO  testBase.BaseClass - Test Started
+10:28:10.659 [TestNG-tests-1] INFO  testBase.BaseClass - register button clicked
+10:28:14.589 [TestNG-tests-1] INFO  testBase.BaseClass - Browser closed successfully
+10:28:14.589 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Finished =====
+10:30:20.494 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:30:20.494 [TestNG-tests-2] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:30:20.497 [TestNG-tests-2] INFO  testBase.BaseClass - Launching browser: edge
+10:30:20.497 [TestNG-tests-1] INFO  testBase.BaseClass - Launching browser: chrome
+10:30:21.691 [TestNG-tests-2] ERROR testBase.BaseClass - Error during setup: io.github.bonigarcia.wdm.config.WebDriverManagerException: java.net.UnknownHostException: msedgedriver.azureedge.net
+10:31:01.018 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:31:01.018 [TestNG-tests-2] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:31:01.022 [TestNG-tests-2] INFO  testBase.BaseClass - Launching browser: edge
+10:31:01.022 [TestNG-tests-1] INFO  testBase.BaseClass - Launching browser: chrome
+10:31:02.027 [TestNG-tests-2] ERROR testBase.BaseClass - Error during setup: io.github.bonigarcia.wdm.config.WebDriverManagerException: java.net.UnknownHostException: msedgedriver.azureedge.net
+10:32:43.226 [TestNG-tests-2] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:32:43.226 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Started =====
+10:32:43.228 [TestNG-tests-2] INFO  testBase.BaseClass - Launching browser: edge
+10:32:43.228 [TestNG-tests-1] INFO  testBase.BaseClass - Launching browser: chrome
+10:32:44.273 [TestNG-tests-2] ERROR testBase.BaseClass - Error during setup: io.github.bonigarcia.wdm.config.WebDriverManagerException: java.net.UnknownHostException: msedgedriver.azureedge.net
+10:32:54.009 [TestNG-tests-1] INFO  testBase.BaseClass - Application launched successfully
+10:32:54.009 [TestNG-tests-1] INFO  testBase.BaseClass - Test Started
+10:32:54.778 [TestNG-tests-1] INFO  testBase.BaseClass - register button clicked
+10:32:57.870 [TestNG-tests-1] INFO  testBase.BaseClass - Browser closed successfully
+10:32:57.870 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Finished =====
+10:41:06.632 [TestNG-tests-1] INFO  testBase.BaseClass - Application launched successfully
+10:41:06.639 [TestNG-tests-1] INFO  testBase.BaseClass - Test Started
+10:41:07.961 [TestNG-tests-1] INFO  testBase.BaseClass - register button clicked
+10:41:13.120 [TestNG-tests-1] INFO  testBase.BaseClass - Browser closed successfully
+10:41:13.121 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Finished =====
+10:42:35.079 [TestNG-tests-1] INFO  testBase.BaseClass - Application launched successfully
+10:42:35.086 [TestNG-tests-1] INFO  testBase.BaseClass - Test Started
+10:42:36.059 [TestNG-tests-1] INFO  testBase.BaseClass - register button clicked
+10:42:38.990 [TestNG-tests-1] INFO  testBase.BaseClass - Browser closed successfully
+10:42:38.991 [TestNG-tests-1] INFO  testBase.BaseClass - ===== Test Execution Finished =====
+10:51:35.030 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:51:35.030 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:51:35.033 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+10:51:35.033 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:51:36.239 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistration - Error during setup: io.github.bonigarcia.wdm.config.WebDriverManagerException: java.net.UnknownHostException: msedgedriver.azureedge.net
+10:52:49.551 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:52:49.551 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:52:49.555 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+10:52:49.555 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:52:50.706 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistration - Error during setup: io.github.bonigarcia.wdm.config.WebDriverManagerException: java.net.UnknownHostException: msedgedriver.azureedge.net
+10:54:30.633 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:54:30.633 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:54:30.635 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+10:54:30.635 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:54:30.721 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistration - Error during setup: Unable to obtain: msedgedriver, error msedgedriver must exist: C:\drivers\msedgedriver.exe
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/
+Build info: version: '4.24.0', revision: '748ffc9bc3'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: EdgeDriver
+10:56:55.319 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:56:55.321 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:58:57.847 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:58:57.849 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:00:35.178 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:00:35.180 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:03:20.895 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:03:20.897 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:03:37.164 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:03:37.203 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:03:37.971 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:03:43.274 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:03:43.274 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:03:50.297 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:03:50.299 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:03:50.365 [main] ERROR testCases.TC001_AccountRegistration - Error during setup: Unable to obtain: chromedriver, error chromedriver must exist: C:\drivers\chromedriver.exe
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/
+Build info: version: '4.24.0', revision: '748ffc9bc3'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: ChromeDriver
+11:04:08.474 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:04:08.479 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:04:08.538 [main] ERROR testCases.TC001_AccountRegistration - Error during setup: Unable to obtain: chromedriver, error chromedriver must exist: C:\drivers\chromedriver.exe
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/
+Build info: version: '4.24.0', revision: '748ffc9bc3'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: ChromeDriver
+11:05:04.736 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:05:04.739 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:05:11.736 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:05:11.783 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:05:12.693 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:05:16.582 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:05:16.583 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:05:59.312 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:05:59.312 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:05:59.315 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:05:59.315 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+11:06:00.251 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistration - Error during setup: Unable to obtain: msedgedriver, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_147_WINDOWS)
+Build info: version: '4.24.0', revision: '748ffc9bc3'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: EdgeDriver
+11:06:06.792 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:06:06.798 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+11:06:07.797 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:06:11.806 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:06:11.807 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:06:32.790 [main] ERROR testCases.TC001_AccountRegistration - Error during setup: null
+11:07:37.593 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:07:37.593 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:07:37.596 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:07:37.596 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+11:07:37.651 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistration - Error during setup: Unable to obtain: msedgedriver, error msedgedriver must exist: C:\drivers\msedgedriver.exe
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/
+Build info: version: '4.24.0', revision: '748ffc9bc3'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: EdgeDriver
+11:07:41.335 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:07:41.341 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+11:07:42.258 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:08:05.341 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:08:05.344 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:12:49.549 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:12:49.562 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+11:12:50.490 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:12:54.109 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:12:54.109 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:14:58.705 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:14:58.705 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:14:58.707 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - Launching browser: edge
+11:14:58.707 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:14:58.764 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistration - Error during setup: Unable to obtain: msedgedriver, error msedgedriver must exist: C:\drivers\msedgedriver.exe
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/
+Build info: version: '4.24.0', revision: '748ffc9bc3'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: EdgeDriver
+11:15:03.373 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:15:03.380 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+11:15:04.885 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:15:09.180 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:15:09.180 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:16:21.500 [main] ERROR testCases.TC001_AccountRegistration - Error during setup: null
+11:19:11.200 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:19:11.201 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:19:18.204 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:19:18.256 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:19:20.147 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:19:23.595 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:19:23.595 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:20:33.417 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:20:33.457 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:20:34.467 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:20:38.460 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:20:38.460 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:24:05.956 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:24:05.987 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+11:24:07.508 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:24:13.255 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:24:13.255 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:28:34.532 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:28:34.548 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+11:28:35.765 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:28:59.116 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:28:59.116 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+12:05:38.907 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+12:05:38.911 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+12:05:47.784 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+12:05:47.856 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+12:05:48.666 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+12:05:51.956 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+12:05:52.261 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+12:05:52.262 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+12:07:43.497 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+12:07:43.499 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+12:07:54.867 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+12:07:54.906 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+12:07:57.120 [main] INFO  testCases.TC002_LoginTest - TC002 ended
+12:07:57.501 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+12:07:57.501 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+14:23:27.926 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+14:23:27.931 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+14:23:34.900 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+14:23:35.310 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+14:23:35.311 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+14:25:38.028 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+14:25:38.030 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+14:25:41.417 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+14:25:41.728 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+14:25:41.728 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+14:28:11.163 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+14:28:11.165 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+14:28:14.825 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+14:28:15.213 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+14:28:15.214 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+14:29:47.373 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+14:29:47.375 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+14:29:51.170 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+14:29:51.556 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+14:29:51.557 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+14:35:55.528 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+14:35:55.530 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+14:35:59.368 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - Application launched successfully
+14:36:01.095 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+14:36:06.474 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+14:36:19.112 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+14:36:31.167 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+14:36:31.167 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+14:38:18.776 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+14:38:18.780 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+14:38:32.040 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - Application launched successfully
+14:38:33.008 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+14:38:35.993 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+14:38:47.965 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+14:39:00.046 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+14:39:00.046 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+09:50:09.844 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+09:50:41.829 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+09:50:41.888 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+09:50:42.784 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:50:42.789 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:50:42.796 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:53:22.525 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - Test Started
+09:53:22.566 [TestNG-tests-1] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+09:53:23.428 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:53:23.433 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:53:23.440 [TestNG-tests-1] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:53:59.417 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+09:53:59.421 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+09:54:06.739 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+09:54:08.392 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:54:11.941 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:54:23.042 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:54:34.316 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+09:54:34.316 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+09:56:20.740 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+09:56:20.788 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+09:56:21.647 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:56:21.653 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+09:56:21.658 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:00:50.402 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:00:50.443 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:01:23.747 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:01:23.794 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:04:02.111 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+10:04:02.113 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+10:04:05.926 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+10:04:05.972 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:04:09.609 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+10:04:09.609 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+10:04:24.944 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:04:24.989 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:04:24.990 [main] ERROR testCases.TC002_LoginTest - Test failed: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+10:06:03.326 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:06:03.378 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:06:03.379 [main] ERROR testCases.TC002_LoginTest - Test failed: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+10:06:38.507 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:06:38.547 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:06:38.548 [main] ERROR testCases.TC002_LoginTest - Test failed: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+10:09:59.104 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:10:41.352 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:10:41.355 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:10:45.813 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+10:10:45.823 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:10:46.469 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:10:50.787 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+10:10:50.787 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+10:10:50.798 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+10:10:50.798 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+10:10:53.417 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+10:10:53.432 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:10:58.745 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+10:10:58.745 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+10:10:59.744 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:10:59.744 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:11:03.750 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:11:03.756 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:11:08.383 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+10:11:08.383 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+10:11:08.385 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:11:08.386 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:11:11.603 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:11:11.605 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:11:24.783 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+10:11:24.783 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+10:11:24.785 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:11:24.786 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:11:28.437 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:11:28.446 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:11:42.721 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+10:11:42.721 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+10:12:50.676 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:12:50.678 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:12:54.357 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+10:12:54.372 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:12:54.980 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:12:58.399 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+10:12:58.399 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+10:12:58.408 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+10:12:58.408 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+10:13:01.718 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+10:13:01.722 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:13:05.238 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+10:13:05.238 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+10:13:06.357 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:13:06.357 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:13:09.356 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:13:09.365 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:13:12.696 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+10:13:12.697 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+10:13:12.698 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:13:12.698 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:13:15.782 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:13:15.785 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:13:30.644 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+10:13:30.644 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+10:13:30.646 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:13:30.647 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:13:33.559 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:13:33.559 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:13:44.892 [main] INFO  testCases.TC003_LoginDDT - Browser closed successfully
+10:13:44.893 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Finished =====
+10:16:41.526 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:16:41.528 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:16:44.970 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+10:16:44.989 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:16:46.034 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:17:08.656 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+10:17:08.658 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+10:17:12.360 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+10:17:12.383 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:17:18.322 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:17:18.322 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:17:22.536 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:17:22.549 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:17:29.569 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:17:29.570 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:17:35.426 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:17:35.430 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+10:17:48.622 [main] INFO  testCases.TC003_LoginDDT - ===== Test Execution Started =====
+10:17:48.623 [main] INFO  testCases.TC003_LoginDDT - Launching browser: chrome
+10:17:53.126 [main] INFO  testCases.TC003_LoginDDT - Application launched successfully
+10:17:53.128 [main] INFO  testCases.TC003_LoginDDT - ********** TC003 Login DDT Started **********
+11:09:32.722 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:09:32.726 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:09:40.991 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:09:41.009 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:09:42.025 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:09:46.102 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+11:09:46.103 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+11:09:49.185 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+11:09:49.200 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+12:18:11.818 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+12:18:11.822 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+12:18:18.699 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+12:18:18.723 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+12:18:19.789 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+12:18:24.235 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+12:18:24.235 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+12:18:27.350 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+12:18:27.354 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+12:20:57.153 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+12:20:57.155 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+12:21:01.517 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+12:21:01.545 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+12:21:02.352 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+12:21:06.176 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+12:21:06.176 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+12:21:08.920 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+12:21:08.927 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+12:52:14.351 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+12:52:14.356 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+12:52:20.360 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+12:52:20.380 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+12:52:21.170 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+12:52:24.074 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+12:52:24.079 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+12:52:27.454 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+12:52:27.462 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+12:53:31.028 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+12:53:31.031 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+12:53:35.372 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+12:53:35.394 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+12:53:36.249 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+12:53:39.836 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+12:53:39.836 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+12:53:55.071 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+12:53:55.075 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+12:58:41.745 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+12:58:41.749 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+12:58:45.955 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+12:58:45.981 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+12:58:46.613 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+12:58:49.426 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+12:58:49.426 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+12:58:52.660 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+12:58:52.662 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+13:00:04.975 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+13:00:04.977 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+13:00:08.764 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+13:00:08.790 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+13:00:10.004 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+13:00:16.371 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+13:00:16.371 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+13:00:19.789 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+13:00:19.791 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+13:05:36.512 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+13:05:36.515 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+13:05:40.843 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+13:05:40.862 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+13:05:41.628 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+13:05:44.856 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+13:05:44.856 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+13:05:47.561 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+13:05:47.573 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+13:08:15.539 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+13:08:15.543 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+13:08:22.459 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+13:08:22.493 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+13:08:23.393 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+13:08:26.141 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+13:08:26.141 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+13:08:30.366 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+13:08:30.369 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+13:10:02.311 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+13:10:02.314 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+13:10:07.141 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+13:10:07.167 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+13:11:47.033 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+13:11:47.037 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+13:11:51.196 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+13:11:51.224 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:44:05.216 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:44:05.219 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:44:05.279 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+10:44:05.280 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+10:49:25.517 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:49:25.521 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:49:25.602 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+10:49:25.603 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+10:59:40.184 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:59:40.188 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:59:45.480 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:59:56.304 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+10:59:56.304 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+10:59:56.317 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+10:59:56.317 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+10:59:58.103 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+11:00:08.367 [main] ERROR testCases.TC002_LoginTest - Test failed: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.linkText: My Account' (tried for 10 second(s) with 500 milliseconds interval)
+11:00:08.642 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+11:00:08.642 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+11:00:44.966 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:00:44.969 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:00:47.690 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:00:58.209 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:00:58.209 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:00:58.218 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+11:00:58.218 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+11:00:59.972 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+11:01:10.167 [main] ERROR testCases.TC002_LoginTest - Test failed: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.linkText: My Account' (tried for 10 second(s) with 500 milliseconds interval)
+11:01:10.414 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+11:01:10.414 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+11:08:13.131 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:08:13.136 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:08:16.131 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:08:26.865 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:08:26.865 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:08:26.880 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+11:08:26.881 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+11:08:28.863 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+11:08:39.075 [main] ERROR testCases.TC002_LoginTest - Test failed: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.linkText: My Account' (tried for 10 second(s) with 500 milliseconds interval)
+11:08:39.501 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+11:08:39.501 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+11:24:23.478 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:24:23.481 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:24:26.381 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:24:36.980 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:24:36.981 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:24:36.997 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+11:24:36.999 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+11:24:38.902 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+11:24:49.067 [main] ERROR testCases.TC002_LoginTest - Test failed: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.linkText: My Account' (tried for 10 second(s) with 500 milliseconds interval)
+11:24:49.424 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+11:24:49.425 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+11:26:17.754 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:26:17.758 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:26:20.279 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:26:41.305 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:26:41.305 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:26:41.321 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+11:26:41.322 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+11:26:43.280 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+11:27:03.513 [main] ERROR testCases.TC002_LoginTest - Test failed: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.linkText: My Account' (tried for 20 second(s) with 500 milliseconds interval)
+11:27:03.870 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+11:27:03.871 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+11:28:06.346 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:28:06.349 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:28:13.673 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:28:13.707 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:28:14.734 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:28:19.153 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:28:19.153 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:28:19.161 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+11:28:19.161 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+11:28:22.638 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+11:28:22.642 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+11:28:25.967 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+11:28:25.969 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+10:47:53.370 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+10:47:53.373 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+10:48:01.814 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+10:48:01.832 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+10:48:02.798 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+10:48:07.751 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+10:48:07.751 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+10:48:07.774 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+10:48:07.774 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+10:48:14.180 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+10:48:14.182 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+10:48:20.343 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+10:48:20.344 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
+11:11:22.646 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Started =====
+11:11:22.650 [main] INFO  testCases.TC001_AccountRegistration - Launching browser: chrome
+11:11:29.139 [main] INFO  testCases.TC001_AccountRegistration - Application launched successfully
+11:11:29.158 [main] INFO  testCases.TC001_AccountRegistration - Test Started
+11:11:30.256 [main] INFO  testCases.TC001_AccountRegistration - register button clicked
+11:11:33.677 [main] INFO  testCases.TC001_AccountRegistration - Browser closed successfully
+11:11:33.677 [main] INFO  testCases.TC001_AccountRegistration - ===== Test Execution Finished =====
+11:11:33.684 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Started =====
+11:11:33.684 [main] INFO  testCases.TC002_LoginTest - Launching browser: chrome
+11:11:37.521 [main] INFO  testCases.TC002_LoginTest - Application launched successfully
+11:11:37.524 [main] INFO  testCases.TC002_LoginTest - **********TC002 started**********************************
+11:11:42.121 [main] INFO  testCases.TC002_LoginTest - Browser closed successfully
+11:11:42.122 [main] INFO  testCases.TC002_LoginTest - ===== Test Execution Finished =====
